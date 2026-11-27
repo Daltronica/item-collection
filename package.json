@@ -1,0 +1,14 @@
+{
+  "name": "character-app",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^41.1.0"
+  },
+  "allowScripts": {
+    "electron@41.10.7": true
+  }
+}
